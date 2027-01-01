@@ -6,7 +6,9 @@
 
 Full-stack & backend developer, AI automation, and developer tools.
 
-[LinkedIn](https://www.linkedin.com/in/pandufr/) • [Portfolio](https://panpan.my.id/) • [Email](mailto:pandu.fathika22@gmail.com)
+<a href="https://www.linkedin.com/in/pandufr/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://panpan.my.id/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/></a>
+<a href="mailto:pandu.fathika22@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 - 🎓 Information Systems, class of 2025, Tangerang
 - 💻 I build web apps and the APIs behind them
@@ -15,19 +17,14 @@ Full-stack & backend developer, AI automation, and developer tools.
 
 ### Tech Stack
 
-```text
-Languages : TypeScript, Python, C++, Rust
-Frontend  : React, Next.js
-Backend   : Node.js, PostgreSQL
-Infra     : Cloudflare, Docker
-```
+<img src="https://skillicons.dev/icons?theme=dark&i=typescript,python,cpp,rust,react,nextjs,nodejs,postgresql,cloudflare,docker&perline=10" alt="TypeScript, Python, C++, Rust, React, Next.js, Node.js, PostgreSQL, Cloudflare, Docker"/>
 
 ### Projects
 
-- [oh-my-kilo](https://github.com/PanPanFR/oh-my-kilo) `[TS]` — Curated Kilo Code config pack with specialized AI agents, skills, and rules.
-- [oh-my-openkilo](https://github.com/PanPanFR/oh-my-openkilo) `[JS]` — OpenCode config pack with specialized agents and knowledge-graph tooling.
-- [FlickPane](https://github.com/PanPanFR/flickpane) `[Rust]` — Fast, lightweight Windows application launcher.
-- [Pointmark](https://github.com/PanPanFR/Pointmark) `[TS]` — Click any element on a web page and turn changes into prompts for your AI assistant.
+- [oh-my-kilo](https://github.com/PanPanFR/oh-my-kilo) <img height="20" src="https://skillicons.dev/icons?theme=dark&i=typescript" alt="TypeScript"/> — Curated Kilo Code config pack with specialized AI agents, skills, and rules.
+- [oh-my-openkilo](https://github.com/PanPanFR/oh-my-openkilo) <img height="20" src="https://skillicons.dev/icons?theme=dark&i=javascript" alt="JavaScript"/> — OpenCode config pack with specialized agents and knowledge-graph tooling.
+- [FlickPane](https://github.com/PanPanFR/flickpane) <img height="20" src="https://skillicons.dev/icons?theme=dark&i=rust" alt="Rust"/> — Fast, lightweight Windows application launcher.
+- [Pointmark](https://github.com/PanPanFR/Pointmark) <img height="20" src="https://skillicons.dev/icons?theme=dark&i=typescript" alt="TypeScript"/> — Click any element on a web page and turn changes into prompts for your AI assistant.
 
 ### Status
 
