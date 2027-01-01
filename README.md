@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbGxsdzB0NTNhbzBlMWMzdG15dnU1Nnk1c3BibDJoemY3MWFpbTRsYyZlcD12MV9pbnRlcm5hbGdfZ2lmX3byYnlfaWQmY3Q9cw/UmWpVKOvNEv6CHVtl7/giphy.gif" width="170"/>
+  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbGxsdzB0NTNhbzBlMWMzdG15dnU1Nnk1c3BibDJoemY3MWFpbTRsYyZlcD12MV9pbnRlcm5hbGdfZ2lmX3byYnlfaWQmY3Q9cw/UmWpVKOvNEv6CHVtl7/giphy.gif" width="120"/>
 </div>
 
 <h1 align="center">Hi there, I'm panpan</h1>
@@ -10,13 +10,13 @@
 
 <div align="center">
   <a href="https://www.linkedin.com/in/pandufr/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-1A1B27?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://panpan.my.id/">
     <img src="https://img.shields.io/badge/Portfolio-1A1B27?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
   </a>
   <a href="mailto:pandu.fathika22@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-1A1B27?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </div>
 
@@ -27,13 +27,13 @@
 * 🤖 AI tools and automation are my playground
 * 🎮 C++ plugins for Android games, 32 and 64-bit
 
-### 🛠️ Tech Stack
+### `> cat stack.txt`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=typescript,python,cpp,rust,react,nextjs,nodejs,postgresql,cloudflare,docker&perline=10" alt="TypeScript, Python, C++, Rust, React, Next.js, Node.js, PostgreSQL, Cloudflare, Docker"/>
+  <img src="https://skillicons.dev/icons?theme=dark&i=typescript,python,cpp,rust,react,nextjs,nodejs,postgresql,cloudflare,docker&perline=10" alt="TypeScript, Python, C++, Rust, React, Next.js, Node.js, PostgreSQL, Cloudflare, Docker"/>
 </p>
 
-### 🚀 Featured
+### `> ls ~/projects`
 
 <p align="center">
   <a href="https://github.com/PanPanFR/oh-my-openkilo">
@@ -48,7 +48,7 @@
   </a>
 </p>
 
-### 📊 GitHub Stats
+### `> git log --stat`
 
 <p align="center">
   <img height="165" src="https://github-stats-dusky-mu.vercel.app/api?username=PanPanFR&theme=tokyonight&hide_border=true&show_icons=true" alt="GitHub Stats"/>
