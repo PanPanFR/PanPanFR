@@ -1,4 +1,4 @@
-<h1 align="center">PanPan <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="35px"/></h1>
+<h1 align="center">PanPan</h1>
 
 <h3 align="center">Full-stack & backend developer, AI automation, and developer tools</h3>
 
