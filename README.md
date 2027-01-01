@@ -15,7 +15,7 @@
 </div>
 
 <h1 align="center">
-  Hi there, I'm Pandu Fatikha Rahmadana (panpan)
+  Hi there, I'm panpan
 </h1>
 
 <h3 align="center">
@@ -33,7 +33,6 @@
 * 💻 Full-stack & backend, APIs, web apps
 * 🤖 AI, automation & developer tools
 * 🎮 Android game plugins in C++ (32-bit & 64-bit)
-* ⚡ Solving problems logically, coding to Rubik's cubes
 
 ### <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExbWlobWRrbG1tcjZ5czNya252eGVmeHl1OG5sYThicTIxdXJsb2VwciZlcD12MV9pbnRlcm5hbGdfZ2lmX3byYnlfaWQmY3Q9cw/23D8NR89IoZUC9jgsO/giphy.gif" width="35px"> Tech Stack
 
