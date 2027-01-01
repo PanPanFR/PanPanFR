@@ -1,36 +1,29 @@
-<table>
-  <tr>
-    <td width="240" align="center" valign="middle">
-      <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbGxsdzB0NTNhbzBlMWMzdG15dnU1Nnk1c3BibDJoemY3MWFpbTRsYyZlcD12MV9pbnRlcm5hbGdfZ2lmX3byYnlfaWQmY3Q9cw/UmWpVKOvNEv6CHVtl7/giphy.gif" width="200"/>
-    </td>
-    <td valign="middle">
+<img width="100%" src="assets/scene.svg" alt="panpan's desk at night"/>
 
-# panpan
-
-Full-stack & backend developer, AI automation, and developer tools.
-
-- 🎓 Information Systems, class of 2025, Tangerang
-- 💻 I build web apps and the APIs behind them
-- 🤖 AI tools and automation are my playground
-- 🎮 C++ plugins for Android games (32 & 64-bit)
-
-    </td>
-  </tr>
-</table>
+<h1 align="center">panpan</h1>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/pandufr/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://panpan.my.id/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="mailto:pandu.fathika22@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/pandufr/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://panpan.my.id/"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=google-chrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="mailto:pandu.fathika22@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-### 🛠️ Tech Stack
+<div align="center">
 
-<img src="https://skillicons.dev/icons?theme=dark&i=typescript,python,cpp,rust,react,nextjs,nodejs,postgresql,cloudflare,docker&perline=10" alt="TypeScript, Python, C++, Rust, React, Next.js, Node.js, PostgreSQL, Cloudflare, Docker"/>
+🎓 Information Systems, class of 2025, Tangerang
+💻 I build web apps and the APIs behind them
+🤖 AI tools and automation are my playground
+🎮 C++ plugins for Android games (32 & 64-bit)
 
-### 🚀 Projects
+</div>
 
-- [oh-my-kilo](https://github.com/PanPanFR/oh-my-kilo) <img height="20" src="https://skillicons.dev/icons?theme=dark&i=typescript" alt="TypeScript"/> — Curated Kilo Code config pack with specialized AI agents, skills, and rules.
-- [oh-my-openkilo](https://github.com/PanPanFR/oh-my-openkilo) <img height="20" src="https://skillicons.dev/icons?theme=dark&i=javascript" alt="JavaScript"/> — OpenCode config pack with specialized agents and knowledge-graph tooling.
-- [FlickPane](https://github.com/PanPanFR/flickpane) <img height="20" src="https://skillicons.dev/icons?theme=dark&i=rust" alt="Rust"/> — Fast, lightweight Windows application launcher.
-- [Pointmark](https://github.com/PanPanFR/Pointmark) <img height="20" src="https://skillicons.dev/icons?theme=dark&i=typescript" alt="TypeScript"/> — Click any element on a web page and turn changes into prompts for your AI assistant.
+<p align="center">
+  <img src="https://skillicons.dev/icons?theme=dark&i=typescript,python,cpp,rust,react,nextjs,nodejs,postgresql,cloudflare,docker&perline=10" alt="TypeScript, Python, C++, Rust, React, Next.js, Node.js, PostgreSQL, Cloudflare, Docker"/>
+</p>
+
+<p align="center">
+  <a href="https://github.com/PanPanFR/oh-my-kilo">oh-my-kilo</a> <img height="18" src="https://skillicons.dev/icons?theme=dark&i=typescript" alt="TypeScript"/> ·
+  <a href="https://github.com/PanPanFR/oh-my-openkilo">oh-my-openkilo</a> <img height="18" src="https://skillicons.dev/icons?theme=dark&i=javascript" alt="JavaScript"/> ·
+  <a href="https://github.com/PanPanFR/flickpane">FlickPane</a> <img height="18" src="https://skillicons.dev/icons?theme=dark&i=rust" alt="Rust"/> ·
+  <a href="https://github.com/PanPanFR/Pointmark">Pointmark</a> <img height="18" src="https://skillicons.dev/icons?theme=dark&i=typescript" alt="TypeScript"/>
+</p>
