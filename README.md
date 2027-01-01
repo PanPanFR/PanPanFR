@@ -1,27 +1,50 @@
-<img width="100%" src="assets/pacman.svg" alt="panpan, pacman maze"/>
+<h1 align="center">panpan <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="35px"/></h1>
+
+<h3 align="center">Full-stack & backend developer, AI automation, and developer tools</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/pandufr/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://panpan.my.id/"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=google-chrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="mailto:pandu.fathika22@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=PanPanFR&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views"/>
 </p>
 
-<div align="center">
+<img width="100%" src="assets/pixel-city.svg" alt="Pixel city banner"/>
 
-🎓 Information Systems, class of 2025, Tangerang
-💻 I build web apps and the APIs behind them
-🤖 AI tools and automation are my playground
-🎮 C++ plugins for Android games (32 & 64-bit)
+### About Me
 
-</div>
+Information Systems graduate (2025) from Tangerang. I build web apps and the APIs behind them, and I spend a lot of time on AI tools, automation, and C++ plugins for Android games (32 & 64-bit).
+
+### My Focus Areas
+
+- 🤖 AI, automation, and developer tools
+- 💻 Full-stack and backend development
+- 🎮 Android game plugins in C++
+
+### Connect with Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/pandufr/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://panpan.my.id/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="mailto:pandu.fathika22@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
+
+### GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-stats-dusky-mu.vercel.app/api?username=PanPanFR&theme=radical&hide_border=true&show_icons=true" alt="GitHub Stats"/>
+  <img height="165" src="https://github-stats-dusky-mu.vercel.app/api/top-langs/?username=PanPanFR&theme=radical&hide_border=true&layout=compact" alt="Top Languages"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=PanPanFR&theme=radical&hide_border=true" alt="GitHub Streak"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=PanPanFR&theme=radical&no-frame=true&no-bg=true&column=4" alt="GitHub Trophies"/>
+</p>
+
+### Languages and Tools
 
 <p align="center">
   <img src="https://skillicons.dev/icons?theme=dark&i=typescript,python,cpp,rust,react,nextjs,nodejs,postgresql,cloudflare,docker&perline=10" alt="TypeScript, Python, C++, Rust, React, Next.js, Node.js, PostgreSQL, Cloudflare, Docker"/>
 </p>
 
-<p align="center">
-  <a href="https://github.com/PanPanFR/oh-my-kilo">oh-my-kilo</a> <img height="18" src="https://skillicons.dev/icons?theme=dark&i=typescript" alt="TypeScript"/> ·
-  <a href="https://github.com/PanPanFR/oh-my-openkilo">oh-my-openkilo</a> <img height="18" src="https://skillicons.dev/icons?theme=dark&i=javascript" alt="JavaScript"/> ·
-  <a href="https://github.com/PanPanFR/flickpane">FlickPane</a> <img height="18" src="https://skillicons.dev/icons?theme=dark&i=rust" alt="Rust"/> ·
-  <a href="https://github.com/PanPanFR/Pointmark">Pointmark</a> <img height="18" src="https://skillicons.dev/icons?theme=dark&i=typescript" alt="TypeScript"/>
-</p>
+<img width="100%" src="assets/flame.svg" alt=""/>
