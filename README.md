@@ -6,13 +6,15 @@
 
 <img width="100%" src="assets/pixel-city.svg" alt="Pixel city banner"/>
 
+<img width="100%" src="assets/pixel-strip.svg" alt=""/>
+
 <p align="center">
   <img src="https://i.gifer.com/Vp3L.gif" width="1000" height="40"/>
 </p>
 
 ### About Me
 
-Full-stack & backend developer, AI automation, and developer tools. Information Systems graduate (2025) from Indonesia. I build web apps and the APIs behind them, and I spend a lot of time on AI tools, automation, and C++ plugins for Android games (32 & 64-bit).
+Full-stack & backend developer, AI automation, and developer tools. Information Systems graduate (2025) from Indonesia. I build web apps and the APIs behind them, and I spend a lot of time on AI tools, automation, and C++ plugins for Android games.
 
 <p align="center">
   <img src="https://i.gifer.com/Vp3L.gif" width="1000" height="40"/>
@@ -66,5 +68,7 @@ Full-stack & backend developer, AI automation, and developer tools. Information 
 <p align="center">
   <img src="https://skillicons.dev/icons?theme=dark&i=typescript,python,cpp,rust,react,nextjs,nodejs,postgresql,cloudflare,docker&perline=10" alt="TypeScript, Python, C++, Rust, React, Next.js, Node.js, PostgreSQL, Cloudflare, Docker"/>
 </p>
+
+<img width="100%" src="assets/pixel-strip.svg" alt=""/>
 
 <img width="100%" src="assets/flame.svg" alt=""/>
