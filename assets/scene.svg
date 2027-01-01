@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#16161e"/>
+      <stop offset="1" stop-color="#1f2335"/>
+    </linearGradient>
+    <radialGradient id="lamp" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e0af68" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#e0af68" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="360" fill="url(#sky)"/>
+  <!-- window -->
+  <rect x="860" y="40" width="260" height="200" rx="12" fill="#101014" stroke="#3b4261" stroke-width="4"/>
+  <line x1="990" y1="40" x2="990" y2="240" stroke="#3b4261" stroke-width="4"/>
+  <line x1="860" y1="140" x2="1120" y2="140" stroke="#3b4261" stroke-width="4"/>
+  <circle cx="1060" cy="85" r="24" fill="#e0af68"/>
+  <circle cx="1048" cy="78" r="20" fill="#101014"/>
+  <g fill="#c0caf5">
+    <circle cx="900" cy="75" r="3"><animate attributeName="opacity" values="1;0.2;1" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="945" cy="110" r="2.5"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.1s" repeatCount="indefinite"/></circle>
+    <circle cx="915" cy="185" r="3"><animate attributeName="opacity" values="0.8;0.2;0.8" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="1030" cy="190" r="2.5"><animate attributeName="opacity" values="1;0.3;1" dur="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="1085" cy="160" r="2"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.2s" repeatCount="indefinite"/></circle>
+  </g>
+  <!-- shelf with books -->
+  <rect x="70" y="150" width="220" height="10" rx="4" fill="#3b4261"/>
+  <rect x="90" y="100" width="22" height="50" rx="3" fill="#7aa2f7"/>
+  <rect x="116" y="92" width="22" height="58" rx="3" fill="#9ece6a"/>
+  <rect x="142" y="106" width="22" height="44" rx="3" fill="#bb9af7"/>
+  <rect x="168" y="96" width="22" height="54" rx="3" fill="#e0af68"/>
+  <rect x="210" y="118" width="44" height="32" rx="4" fill="#24283b" stroke="#3b4261" stroke-width="3"/>
+  <!-- plant -->
+  <path d="M232 118 q-14 -26 -30 -30 M232 118 q0 -30 12 -42 M232 118 q16 -22 30 -24" stroke="#9ece6a" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <!-- desk -->
+  <rect x="0" y="300" width="1200" height="60" fill="#24283b"/>
+  <rect x="0" y="296" width="1200" height="8" fill="#3b4261"/>
+  <!-- lamp glow + lamp -->
+  <circle cx="330" cy="215" r="120" fill="url(#lamp)"/>
+  <line x1="330" y1="300" x2="330" y2="225" stroke="#565f89" stroke-width="7" stroke-linecap="round"/>
+  <path d="M298 225 L362 225 L344 182 L316 182 Z" fill="#e0af68"/>
+  <!-- laptop -->
+  <rect x="500" y="190" width="200" height="110" rx="10" fill="#16161e" stroke="#565f89" stroke-width="4"/>
+  <rect x="516" y="206" width="90" height="9" rx="4" fill="#7aa2f7"/>
+  <rect x="532" y="226" width="130" height="9" rx="4" fill="#9ece6a"/>
+  <rect x="532" y="246" width="100" height="9" rx="4" fill="#bb9af7"/>
+  <rect x="516" y="266" width="70" height="9" rx="4" fill="#e0af68">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
+  </rect>
+  <path d="M485 300 L715 300 L700 312 L500 312 Z" fill="#3b4261"/>
+  <!-- blue cat sitting by the laptop -->
+  <g>
+    <ellipse cx="790" cy="282" rx="46" ry="20" fill="#3d59a1"/>
+    <path d="M752 282 q-6 -52 38 -52 q44 0 38 52 Z" fill="#7aa2f7"/>
+    <circle cx="790" cy="205" r="34" fill="#7aa2f7"/>
+    <path d="M764 184 L756 150 L786 170 Z" fill="#7aa2f7"/>
+    <path d="M816 184 L824 150 L794 170 Z" fill="#7aa2f7"/>
+    <path d="M768 178 L763 160 L780 171 Z" fill="#bb9af7"/>
+    <path d="M812 178 L817 160 L800 171 Z" fill="#bb9af7"/>
+    <rect x="758" y="196" width="64" height="16" rx="8" fill="#16161e"/>
+    <path d="M834 282 q40 4 44 -26" stroke="#7aa2f7" stroke-width="11" fill="none" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" values="0 834 282;-7 834 282;0 834 282" dur="2.6s" repeatCount="indefinite"/>
+    </path>
+    <circle cx="790" cy="158" r="7" fill="#7dcfff">
+      <animate attributeName="cy" values="158;148;158" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0.4;0.9" dur="2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <!-- mug with steam -->
+  <rect x="430" y="268" width="36" height="32" rx="5" fill="#bb9af7"/>
+  <path d="M466 276 q16 6 0 16" stroke="#bb9af7" stroke-width="5" fill="none"/>
+  <path d="M440 258 q-5 -10 0 -18 M456 258 q5 -10 0 -18" stroke="#a9b1d6" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.7">
+    <animate attributeName="opacity" values="0.7;0.2;0.7" dur="2.4s" repeatCount="indefinite"/>
+  </path>
+</svg>
