@@ -1,4 +1,4 @@
-<img width="100%" src="assets/blackhole.svg" alt="panpan, black hole"/>
+<img width="100%" src="assets/pacman.svg" alt="panpan, pacman maze"/>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/pandufr/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
