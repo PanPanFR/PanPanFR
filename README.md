@@ -1,51 +1,56 @@
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/departures-board-dark.svg">
-  <img alt="PanPan, FULL-STACK &amp; BACKEND: Full-stack &amp; backend developer, AI automation, and developer tools. A split-flap departures board that clatters into place, spelling the name and listing departures to oh-my-kilo, oh-my-openkilo, Pointmark, flickpane. Now boarding: Building AI tools, automation, and Android game plugins." src="./assets/departures-board-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/breakdown-hero-dark.svg">
+  <img alt="PanPan: Full-stack &amp; backend developer, AI automation, and developer tools. A visual-effects shot breakdown: a city with one tower for every day of the last year, as tall as that day was busy, shown as wireframe, clay, normals and depth passes and then the final sunset beauty pass, with the name as the title. 1,154 contributions on 118 active days." src="./assets/breakdown-hero-light.svg" width="100%">
 </picture>
 </p>
 
-<p align="center"><b>PanPan</b> · FULL-STACK &amp; BACKEND<br>Full-stack &amp; backend developer, AI automation, and developer tools.</p>
+<p align="center"><b>PanPan</b> · Full-stack &amp; backend developer, AI automation, and developer tools.</p>
 <p align="center"><a href="https://panpan.my.id/"><img src="./assets/links/website.svg" alt="panpan.my.id" height="28"></a> <a href="mailto:pandu.fathika22@gmail.com"><img src="./assets/links/email.svg" alt="pandu.fathika22@gmail.com" height="28"></a> <a href="https://instagram.com/panpan_fr/"><img src="./assets/links/instagram.svg" alt="Instagram" height="28"></a></p>
 
-**Itinerary.** Full-stack & backend developer, AI automation, and developer tools. Information Systems graduate (2025) from Indonesia. I build web apps and the APIs behind them, and I spend a lot of time on AI tools, automation, and C++ plugins for Android games.
+**Logline.** Full-stack & backend developer, AI automation, and developer tools. Information Systems graduate (2025) from Indonesia. I build web apps and the APIs behind them, and I spend a lot of time on AI tools, automation, and C++ plugins for Android games.
 
-**Now boarding:** Building AI tools, automation, and Android game plugins.
+**In production:** Building AI tools, automation, and Android game plugins.
 
-#### Timetable
+#### Comp script
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/departures-timetable-dark.svg">
-  <img alt="Timetable: average contributions per weekday over the last year, busiest on Wednesdays (4.7 a day). 1,154 contributions, 118 active days, longest streak 11 days, 23 stars, 5 followers, on GitHub since 2023." src="./assets/departures-timetable-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/breakdown-script-dark.svg">
+  <img alt="Comp script: the last year is the background plate, frames 1001 to 1365, with oh-my-kilo, oh-my-openkilo, Pointmark, flickpane merged over it, then graded, written out as v118 and viewed. Render log: 1,154 contributions on 118 active days, longest streak 11 days, longest break 120 days, peak day December 31 with 57, 5 followers, 23 stars, on GitHub since 2023. Languages: TypeScript 25%, JavaScript 23%, Rust 17%, Python 13%, HTML 10%, Kotlin 7%." src="./assets/breakdown-script-light.svg" width="100%">
 </picture>
 </p>
 
 <details>
-<summary><sub>Reading the board</sub></summary>
+<summary><sub>Reading the breakdown</sub></summary>
 
-- **Departures** are featured repositories. Flight numbers come from your initials, **via** is the main language, and **stars** are the stars.
-- **Now boarding** is what you are working on now.
-- **The timetable** is the average number of contributions on each day of the week over the last twelve months; the amber row is the busiest day. On the right is the year in numbers.
+- **The shot:** one tower per day of the last 12 months and one row per week, laid out like the contribution calendar (Sunday on the left). A tower is as tall as that day was busy, relative to your busiest day. This week is nearest the camera; the oldest week recedes toward the sun.
+- **The passes:** wireframe, clay, normals and depth are the render passes a CG artist checks before a shot goes out. The hero wipes through them to the final beauty pass, the way a breakdown reel does.
+- **The timeline:** one frame per day, from frame 1001 (where shots start) to 1365. Bar heights are daily contributions, and the diamond marks your busiest day.
+- **Comp script:** the year is the background plate. Featured repositories are Read nodes merged over it, each with a material preview in its language colour. The result is graded, then written out as version v118: one version for every active day.
+- **Colour chart:** language share by bytes across public repositories, above a grey ramp.
+- **The end card:** an on-set lighting reference kit, with a grey ball, a chrome ball reflecting the shot's sunset and a colour chart.
 
-<sub>Artwork: original animated SVG, generated by README Templates · template: Departures. Motion stops if your system asks for reduced motion.</sub>
+<sub>Artwork: original animated SVG, generated by README Templates · template: Breakdown. Motion stops if your system asks for reduced motion.</sub>
 
 </details>
 
-#### Departures
+#### Credits
 
-- `PX101` **[oh-my-kilo](https://github.com/PanPanFR/oh-my-kilo)** · A curated Kilo Code configuration pack with specialized agents, skills, rules, and knowledge-graph tooling.  
+- **[oh-my-kilo](https://github.com/PanPanFR/oh-my-kilo)** · A curated Kilo Code configuration pack with specialized agents, skills, rules, and knowledge-graph tooling.  
   <sub>TypeScript · ★ 12</sub>
-- `PX102` **[oh-my-openkilo](https://github.com/PanPanFR/oh-my-openkilo)** · A curated OpenCode configuration pack with specialized agents, skills, rules, and knowledge-graph tooling.  
+- **[oh-my-openkilo](https://github.com/PanPanFR/oh-my-openkilo)** · A curated OpenCode configuration pack with specialized agents, skills, rules, and knowledge-graph tooling.  
   <sub>JavaScript · ★ 9</sub>
-- `PX103` **[Pointmark](https://github.com/PanPanFR/Pointmark)** · Click any part of a web page, say what to change, and copy it as text for your AI assistant.  
+- **[Pointmark](https://github.com/PanPanFR/Pointmark)** · Click any part of a web page, say what to change, and copy it as text for your AI assistant.  
   <sub>TypeScript</sub>
-- `PX104` **[flickpane](https://github.com/PanPanFR/flickpane)** · Fast, lightweight Windows app, file, and window launcher built in Rust  
+- **[flickpane](https://github.com/PanPanFR/flickpane)** · Fast, lightweight Windows app, file, and window launcher built in Rust  
   <sub>Rust</sub>
+
+**Toolkit:** TypeScript · JavaScript · Rust · Python
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/departures-final-dark.svg">
-  <img alt="Final call: THANKS FOR STOPPING BY." src="./assets/departures-final-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/breakdown-end-dark.svg">
+  <img alt="End card: an on-set lighting reference kit, with a grey ball, a chrome ball and a colour chart. Thanks for watching." src="./assets/breakdown-end-light.svg" width="100%">
 </picture>
 </p>
