@@ -54,7 +54,9 @@ Information Systems graduate (2025) from Indonesia. I build web apps and the API
 </p>
 
 <p align="center">
-  <img src="assets/trophies.svg" alt="Pull Shark, Quickdraw, YOLO"/>
+  <img width="90" src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" alt="Pull Shark"/>
+  <img width="90" src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" alt="Quickdraw"/>
+  <img width="90" src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" alt="YOLO"/>
 </p>
 
 <p align="center">
