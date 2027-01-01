@@ -1,4 +1,4 @@
-<h1 align="center">PanPan</h1>
+<h1 align="center">Hey, I'm panpan <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbGxsdzB0NTNhbzBlMWMzdG15dnU1Nnk1c3BibDJoemY3MWFpbTRsYyZlcD12MV9pbnRlcm5hbGdfZ2lmX3byYnlfaWQmY3Q9cw/UmWpVKOvNEv6CHVtl7/giphy.gif" width="60"/></h1>
 
 <h3 align="center">Full-stack & backend developer, AI automation, and developer tools</h3>
 
