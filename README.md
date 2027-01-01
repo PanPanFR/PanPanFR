@@ -8,6 +8,8 @@
   <a href="mailto:pandu.fathika22@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
+<img width="100%" src="assets/pixel-strip.svg" alt=""/>
+
 <div align="center">
 
 🎓 Information Systems, class of 2025, Tangerang
@@ -27,3 +29,5 @@
   <a href="https://github.com/PanPanFR/flickpane">FlickPane</a> <img height="18" src="https://skillicons.dev/icons?theme=dark&i=rust" alt="Rust"/> ·
   <a href="https://github.com/PanPanFR/Pointmark">Pointmark</a> <img height="18" src="https://skillicons.dev/icons?theme=dark&i=typescript" alt="TypeScript"/>
 </p>
+
+<img width="100%" src="assets/pixel-strip.svg" alt=""/>
