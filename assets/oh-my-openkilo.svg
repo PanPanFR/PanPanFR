@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
+<rect width="800" height="400" rx="24" fill="#1a1b27"/>
+<circle cx="700" cy="60" r="140" fill="#7aa2f7" opacity="0.14"/>
+<circle cx="740" cy="40" r="80" fill="#7aa2f7" opacity="0.12"/>
+<rect x="48" y="52" width="54" height="6" rx="3" fill="#7aa2f7"/>
+<text x="48" y="150" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#c0caf5">oh-my-openkilo</text>
+<text x="48" y="205" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#a9b1d6">A team of AI specialists</text>
+<text x="48" y="242" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#a9b1d6">for OpenCode</text>
+<rect x="48" y="300" width="300" height="40" rx="20" fill="none" stroke="#7aa2f7" stroke-width="2"/>
+<text x="72" y="327" font-family="Consolas, monospace" font-size="19" fill="#7aa2f7">6 agents · 53 skills</text>
+</svg>

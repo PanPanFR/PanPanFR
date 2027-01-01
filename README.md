@@ -37,14 +37,14 @@
 
 <p align="center">
   <a href="https://github.com/PanPanFR/oh-my-openkilo">
-    <img width="400" src="https://github-stats-dusky-mu.vercel.app/api/pin/?username=PanPanFR&repo=oh-my-openkilo&theme=tokyonight&hide_border=true" alt="oh-my-openkilo"/>
+    <img width="400" src="assets/oh-my-openkilo.svg" alt="oh-my-openkilo, a team of AI specialists for OpenCode"/>
   </a>
   <a href="https://github.com/PanPanFR/Pointmark">
-    <img width="400" src="https://github-stats-dusky-mu.vercel.app/api/pin/?username=PanPanFR&repo=Pointmark&theme=tokyonight&hide_border=true" alt="Pointmark"/>
+    <img width="400" src="assets/pointmark.svg" alt="Pointmark, click any element and say what to change"/>
   </a>
   <br/>
   <a href="https://github.com/PanPanFR/flickpane">
-    <img width="400" src="https://github-stats-dusky-mu.vercel.app/api/pin/?username=PanPanFR&repo=flickpane&theme=tokyonight&hide_border=true" alt="FlickPane"/>
+    <img width="400" src="assets/flickpane.svg" alt="FlickPane, fast lightweight Windows launcher built in Rust"/>
   </a>
 </p>
 
