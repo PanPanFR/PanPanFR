@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="170" viewBox="0 0 720 170">
+  <rect width="720" height="170" rx="16" fill="#141321"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <circle cx="120" cy="68" r="42" fill="none" stroke="#fe428e" stroke-width="4"/>
+    <text x="120" y="82" font-size="34">🦈</text>
+    <text x="120" y="140" font-size="19" fill="#fe428e">Pull Shark</text>
+    <circle cx="360" cy="68" r="42" fill="none" stroke="#f8d847" stroke-width="4"/>
+    <text x="360" y="82" font-size="34">⚡</text>
+    <text x="360" y="140" font-size="19" fill="#f8d847">Quickdraw</text>
+    <circle cx="600" cy="68" r="42" fill="none" stroke="#a9fef7" stroke-width="4"/>
+    <text x="600" y="82" font-size="34">🚀</text>
+    <text x="600" y="140" font-size="19" fill="#a9fef7">YOLO</text>
+  </g>
+</svg>
