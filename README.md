@@ -25,7 +25,3 @@ Full-stack & backend developer, AI automation, and developer tools.
 - [oh-my-openkilo](https://github.com/PanPanFR/oh-my-openkilo) <img height="20" src="https://skillicons.dev/icons?theme=dark&i=javascript" alt="JavaScript"/> — OpenCode config pack with specialized agents and knowledge-graph tooling.
 - [FlickPane](https://github.com/PanPanFR/flickpane) <img height="20" src="https://skillicons.dev/icons?theme=dark&i=rust" alt="Rust"/> — Fast, lightweight Windows application launcher.
 - [Pointmark](https://github.com/PanPanFR/Pointmark) <img height="20" src="https://skillicons.dev/icons?theme=dark&i=typescript" alt="TypeScript"/> — Click any element on a web page and turn changes into prompts for your AI assistant.
-
-### Status
-
-Open to full-stack/backend roles, developer tooling collaborations, and interesting open-source projects.
