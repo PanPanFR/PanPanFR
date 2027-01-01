@@ -20,12 +20,12 @@
   </a>
 </div>
 
-### <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="35px"> About Me
+### `> whoami`
 
-* 🎓 Information Systems graduate (2025), Tangerang
-* 💻 Full-stack & backend, APIs, web apps
-* 🤖 AI, automation & developer tools
-* 🎮 Android game plugins in C++ (32-bit & 64-bit)
+* 🎓 Information Systems, class of 2025, Tangerang
+* 💻 I build web apps and the APIs behind them
+* 🤖 AI tools and automation are my playground
+* 🎮 C++ plugins for Android games, 32 and 64-bit
 
 ### 🛠️ Tech Stack
 
