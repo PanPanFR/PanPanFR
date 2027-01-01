@@ -1,6 +1,4 @@
-<h1 align="center">Hey, I'm panpan <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbGxsdzB0NTNhbzBlMWMzdG15dnU1Nnk1c3BibDJoemY3MWFpbTRsYyZlcD12MV9pbnRlcm5hbGdfZ2lmX3byYnlfaWQmY3Q9cw/UmWpVKOvNEv6CHVtl7/giphy.gif" width="60"/></h1>
-
-<h3 align="center">Full-stack & backend developer, AI automation, and developer tools</h3>
+<h1 align="center">Hey, I'm PanPan <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbGxsdzB0NTNhbzBlMWMzdG15dnU1Nnk1c3BibDJoemY3MWFpbTRsYyZlcD12MV9pbnRlcm5hbGdfZ2lmX3byYnlfaWQmY3Q9cw/UmWpVKOvNEv6CHVtl7/giphy.gif" width="60"/></h1>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=PanPanFR&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views"/>
@@ -14,7 +12,7 @@
 
 ### About Me
 
-Information Systems graduate (2025) from Indonesia. I build web apps and the APIs behind them, and I spend a lot of time on AI tools, automation, and C++ plugins for Android games (32 & 64-bit).
+Full-stack & backend developer, AI automation, and developer tools. Information Systems graduate (2025) from Indonesia. I build web apps and the APIs behind them, and I spend a lot of time on AI tools, automation, and C++ plugins for Android games (32 & 64-bit).
 
 <p align="center">
   <img src="https://i.gifer.com/Vp3L.gif" width="1000" height="40"/>
