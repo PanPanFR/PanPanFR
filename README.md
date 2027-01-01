@@ -1,4 +1,4 @@
-<h1 align="center">panpan <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="35px"/></h1>
+<h1 align="center">PanPan <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="35px"/></h1>
 
 <h3 align="center">Full-stack & backend developer, AI automation, and developer tools</h3>
 
@@ -10,7 +10,7 @@
 
 ### <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbGxsdzB0NTNhbzBlMWMzdG15dnU1Nnk1c3BibDJoemY3MWFpbTRsYyZlcD12MV9pbnRlcm5hbGdfZ2lmX3byYnlfaWQmY3Q9cw/UmWpVKOvNEv6CHVtl7/giphy.gif" width="35"/> About Me
 
-Information Systems graduate (2025) from Tangerang. I build web apps and the APIs behind them, and I spend a lot of time on AI tools, automation, and C++ plugins for Android games (32 & 64-bit).
+Information Systems graduate (2025) from Indonesia. I build web apps and the APIs behind them, and I spend a lot of time on AI tools, automation, and C++ plugins for Android games (32 & 64-bit).
 
 ### <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbGxsdzB0NTNhbzBlMWMzdG15dnU1Nnk1c3BibDJoemY3MWFpbTRsYyZlcD12MV9pbnRlcm5hbGdfZ2lmX3byYnlfaWQmY3Q9cw/UmWpVKOvNEv6CHVtl7/giphy.gif" width="35"/> My Focus Areas
 
